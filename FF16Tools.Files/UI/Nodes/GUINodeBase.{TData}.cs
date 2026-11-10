@@ -1,14 +1,16 @@
-﻿using FF16Tools.Files.UI.Nodes.Data;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
+
+using FF16Tools.Files.UI.Nodes.Data;
 
 using Syroot.BinaryData;
 
-using System;
-using System.Collections.Generic;
 using System.Drawing;
-using System.Linq;
 using System.Numerics;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace FF16Tools.Files.UI.Nodes;
 

@@ -1,12 +1,12 @@
-﻿using FF16Tools.Files.Magic;
-using FF16Tools.Pack;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
 
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Reflection;
-using System.Text;
-using System.Threading.Tasks;
+using FF16Tools.Files.Magic;
+using FF16Tools.Pack;
 
 namespace FF16Tools.CLI.Misc;
 

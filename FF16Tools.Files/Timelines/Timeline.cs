@@ -1,4 +1,11 @@
-﻿using FF16Tools.Files.Timelines.Chara.Targets;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
+
+using FF16Tools.Files.Timelines.Chara.Targets;
 using FF16Tools.Files.Timelines.Elements.Battle;
 using FF16Tools.Files.Timelines.UI.Targets;
 

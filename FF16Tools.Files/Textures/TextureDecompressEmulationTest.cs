@@ -1,17 +1,17 @@
-﻿using SharpGen.Runtime;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
 
-using System;
-using System.Collections.Generic;
-using System.Diagnostics;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using SharpGen.Runtime;
+
 using Vortice.Direct3D;
 using Vortice.Direct3D12;
 using Vortice.Direct3D12.Debug;
 using Vortice.DirectStorage;
 using Vortice.Mathematics;
-using Vortice.Win32;
 
 using static Vortice.Direct3D12.D3D12;
 using static Vortice.DirectStorage.DirectStorage;

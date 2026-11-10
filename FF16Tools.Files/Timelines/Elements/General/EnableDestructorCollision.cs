@@ -1,14 +1,4 @@
-﻿using FF16Tools.Files.Timelines.Chara;
-
-using Syroot.BinaryData;
-
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace FF16Tools.Files.Timelines.Elements.General;
+﻿namespace FF16Tools.Files.Timelines.Elements.General;
 
 public class EnableDestructorCollision : TimelineElementBase, ITimelineRangeElement
 {

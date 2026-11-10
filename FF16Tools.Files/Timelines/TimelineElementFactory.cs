@@ -1,12 +1,13 @@
-﻿using FF16Tools.Files.Timelines.Elements.Battle;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
+
+using FF16Tools.Files.Timelines.Elements.Battle;
 using FF16Tools.Files.Timelines.Elements.General;
 using FF16Tools.Files.Timelines.Elements.UI;
-
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace FF16Tools.Files.Timelines;
 

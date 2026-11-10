@@ -1,19 +1,20 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.IO;
-
-using Microsoft.Data.Sqlite;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
 
 using FF16Tools.Files.Nex;
 using FF16Tools.Files.Nex.Entities;
-using System.Data;
+
+using Microsoft.Data.Sqlite;
 using Microsoft.Extensions.Logging;
-using System.Text.Json.Serialization;
-using System.Text.Json;
+
+using System.Data;
 using System.Globalization;
+using System.Text;
+using System.Text.Json;
 
 namespace FF16Tools.Nex.Sqlite;
 

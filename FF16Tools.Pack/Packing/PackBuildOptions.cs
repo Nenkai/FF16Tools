@@ -1,10 +1,13 @@
-﻿using FF16Tools.Pack.Crypto;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
 
-using System;
-using System.Collections.Generic;
-using System.Linq;
+using FF16Tools.Pack.Crypto;
+
 using System.Text;
-using System.Threading.Tasks;
 
 namespace FF16Tools.Pack.Packing;
 

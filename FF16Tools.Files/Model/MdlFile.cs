@@ -1,13 +1,15 @@
-﻿using System.Buffers;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-using System;
-using System.Runtime.InteropServices;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
+
 using System.Text;
 using Syroot.BinaryData;
 using FF16Tools.Shared;
 using FF16Tools.Files.Model.ExternalContent;
+using FF16Tools.Files.Model.Helpers;
 
 namespace FF16Tools.Files.Model;
 

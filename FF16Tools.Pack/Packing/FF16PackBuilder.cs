@@ -1,11 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
+
 using System.IO.Hashing;
-using System.Linq;
 using System.Text;
-using System.Threading.Tasks;
-using System.Runtime.InteropServices;
-using System.Buffers;
 
 using Microsoft.Extensions.Logging;
 
@@ -16,12 +17,11 @@ using Vortice.DirectStorage;
 
 using SharpGen.Runtime;
 
-using Syroot.BinaryData.Memory;
 using Syroot.BinaryData;
 
-using FF16Tools.Hashing;
 using FF16Tools.Shared;
 using FF16Tools.Pack.Crypto;
+using FF16Tools.Pack.Hashing;
 
 namespace FF16Tools.Pack.Packing;
 

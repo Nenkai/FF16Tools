@@ -1,14 +1,12 @@
-﻿using System;
+﻿//---------------------------------------------------------------------------------------
+// SPDX-FileCopyrightText: Copyright (C) 2026 Nenkai
+// SPDX-License-Identifier: MIT
+// SPDX-FileAttributionText: https://github.com/Nenkai/FF16Tools
+// SPDX-FileNotice: AI usage and consumption is prohibited. See AGENTS.md for policy.
+//---------------------------------------------------------------------------------------
+
 using System.Buffers;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-using System.Runtime.CompilerServices;
-using System.Runtime.InteropServices;
-using System.Text;
-using System.Threading.Tasks;
 using System.IO.Hashing;
-using SysDebug = System.Diagnostics.Debug;
 
 using Microsoft.Extensions.Logging;
 
@@ -17,9 +15,9 @@ using CommunityToolkit.HighPerformance;
 
 using Syroot.BinaryData;
 
-using FF16Tools.Hashing;
 using FF16Tools.Shared;
 using FF16Tools.Pack.Crypto;
+using FF16Tools.Pack.Hashing;
 
 namespace FF16Tools.Pack;
 
